@@ -7,7 +7,7 @@
             <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
                 <h4 class="mb-0">📋 Liste des clients</h4>
                 <a href="{{ route('clients.ajouter') }}" class="btn btn-success">
-                    <i class="bi bi-person-plus"></i> Ajouter un client
+                    <i class="bi bi-person-plus"></i> Ajouter 
                 </a>
             </div>
             <div class="card-body p-4">
